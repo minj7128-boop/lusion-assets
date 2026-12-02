@@ -1,31 +1,32 @@
 # LUSION — 굿즈 그래픽 포트폴리오
 
 **루시온(LUSION)** · 1인 그래픽 스튜디오 · 울산
-타이포그래피, 기하 도형, 라인 드로잉을 직접 설계해 폰케이스·티셔츠·맨투맨·토트백·머그·스마트톡으로 만듭니다.
+타이포그래피, 기하 도형, 라인 드로잉을 직접 설계해 폰케이스·티셔츠·맨투맨·토트백·머그로 만듭니다.
 팬아트, 기업 로고, 특정 작품의 캐릭터를 차용하지 않고 자체 설계한 원본만 사용합니다.
 
 - 스토어 · https://litt.ly/minj7128_official
 - 인스타그램 · https://www.instagram.com/lusion.adfilms
-- 포스타입 · https://www.postype.com/@lusion
 - 유튜브 · https://www.youtube.com/@lusionaistudio
+- 틱톡 · https://www.tiktok.com/@minj7128
+- 포스타입 · https://www.postype.com/@lusion
 
 ---
 
-## 1. 케이스 원본 아트워크 (2400 × 3700 px)
+## 1. 케이스 원본 아트워크 (2400 × 3700 px, 6종)
 
-| | |
-|---|---|
-| ![엘 모노그램](assets/01_case_l_night.jpg) | ![슬로우 데이즈](assets/02_case_slow_days.jpg) |
-| **Object 01 — 엘 모노그램**<br>차콜 바탕에 본색 모노그램과 라임 헤어라인 | **Type 02 — 슬로우 데이즈**<br>산세리프 굵기를 살린 타이포 포스터 |
-| ![오늘](assets/03_case_hangul_today.jpg) | ![보태니컬 라인](assets/04_case_botanical.jpg) |
-| **Hangul 03 — 오늘**<br>한글 두 글자를 크게 세운 타이포그래피 | **Botanical 04 — 보태니컬 라인**<br>줄기와 잎을 한 붓으로 이은 라인 드로잉 |
+| | | |
+|---|---|---|
+| ![엘 모노그램](assets/01_case_l_night.jpg) | ![슬로우 데이즈](assets/02_case_slow_days.jpg) | ![오늘](assets/03_case_hangul_today.jpg) |
+| **Object 01 — 엘 모노그램**<br>차콜 바탕에 본색 모노그램과 라임 헤어라인 | **Type 02 — 슬로우 데이즈**<br>산세리프 굵기를 살린 타이포 포스터 | **Hangul 03 — 오늘**<br>한글 두 글자를 크게 세운 타이포그래피 |
+| ![보태니컬 라인](assets/04_case_botanical.jpg) | ![블루 아워](assets/10_case_blue_hour.jpg) | ![그리드 스터디](assets/12_case_grid_study.jpg) |
+| **Botanical 04 — 보태니컬 라인**<br>줄기와 잎을 한 붓으로 이은 라인 드로잉 | **Gradient 10 — 블루 아워**<br>해질녘 색 그라디언트와 가는 지평선 | **Pattern 12 — 그리드 스터디**<br>전면 그리드와 풀블리드 밴드 |
 
 ## 2. 굿즈 적용 시안
 
 | | |
 |---|---|
-| ![루시온 워드마크 티셔츠](assets/mock_tee.jpg) | ![웨이브 스터디 맨투맨](assets/mock_sweat.jpg) |
-| **루시온 워드마크 티셔츠** · 23,900원<br>3000 × 3000 px · 투명 PNG | **웨이브 스터디 맨투맨** · 34,900원<br>3000 × 3000 px · 투명 PNG |
+| ![루시온 워드마크 티셔츠](assets/mock_tee.jpg) | ![조금 느리게 맨투맨](assets/mock_sweat.jpg) |
+| **루시온 워드마크 티셔츠** · 23,900원<br>3000 × 3000 px · 투명 PNG | **조금 느리게 맨투맨** · 34,900원<br>3000 × 3000 px · 투명 PNG |
 | ![보태니컬 라인 토트백](assets/mock_tote.jpg) | ![굿모닝 머그컵](assets/mock_mug.jpg) |
 | **보태니컬 라인 토트백** · 19,000원<br>3000 × 3000 px · 투명 PNG | **굿모닝 머그컵** · 19,000원<br>3000 × 1900 px · 단색 배경 |
 
@@ -55,6 +56,6 @@
 
 ## 5. 연락
 
-루시온 LUSION · 김민재 · minj7128@gmail.com · 010-7128-7289 · 2026. 12.
+루시온 LUSION · 1인 그래픽 스튜디오 · minj7128@gmail.com · 2026. 12.
 
 전체 문서(PDF): [LUSION-portfolio.pdf](LUSION-portfolio.pdf)
